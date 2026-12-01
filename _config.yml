@@ -1,0 +1,9 @@
+{
+  "title": "eyeon",
+  "baseurl": "/eyeon",
+  "markdown": "kramdown",
+  "kramdown": {
+    "input": "GFM",
+    "auto_ids": true
+  }
+}
