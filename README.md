@@ -15,6 +15,12 @@
 [Specification](https://eyereasoner.github.io/eyeon/SPEC/)
 <!-- navigation:end -->
 
+> **eyeon is retired.** It is no longer developed. Development continues in
+> [eyemind](https://github.com/eyereasoner/eyemind), which reads Prolog (`.pl`)
+> programs as described in its [Prolog reference](https://eyereasoner.github.io/eyemind/PL-SPEC)
+> and checks their proofs. eyeon's examples continue there as
+> [Prolog examples](https://eyereasoner.github.io/eyemind/examples/).
+
 A symbolic logic programming language implementing a subset of Prolog, with
 `.pl` programs, query explanations, executable checks, and independently
 checked proof certificates.
